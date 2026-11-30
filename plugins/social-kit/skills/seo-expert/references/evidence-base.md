@@ -1,4 +1,4 @@
-# Evidence Base (independent sources only, current to November 2026)
+# Evidence Base (independent sources only, current to December 2026)
 
 Every recommendation in a strategy should trace back to something here or to a newer independent finding you found in the freshness check. Strength labels: **Strong** = controlled tests or court testimony; **Moderate** = large correlational datasets or consistent findings across several independent analysts; **Weak** = small samples, surveys, vendor marketing data, or secondhand reports.
 
@@ -55,6 +55,7 @@ Implication: on-page optimisation works at the margin; the big swings are decide
 - **December 2025 (Dec 11 to 29):** Ray: ecommerce and retail brands won (Apparel +19%, Retailers +14%, Finance +15%); UGC, Q&A, news and major health publishers lost. Hotel and travel showed a split. Gabe documented heavy YMYL volatility.
 - **March 2026 (Mar 27 to Apr 8, after a short spam update):** Ray called it a first-party, official-source correction. Losers included YouTube, Reddit, Tripadvisor, Yelp, Expedia, Travelocity, Realtor.com. Her travel headline: brand sites win. Aleyda Solis described a shift from intermediaries and aggregators toward destination brands and institutional sources.
 - **May 2026:** Gabe reported it was heavier than March across verticals (secondhand). **Weak.**
+- **November 2026 (Nov 10 to 24):** SISTRIX UK data (Steve Paine, 7,532 domains) found no stand-out sector shift. By business model, platforms (mainly YouTube), institutions and marketplaces gained; reference sites and publishers lost. Reddit and Merriam-Webster were the largest absolute UK losers. Several big "losers" were domain migrations, so check for a migration before diagnosing an update hit. **Moderate (UK only, visibility index, vendor tool).**
 
 Recovery lessons (Gabe, Ray, Shepard): wait for rollout to finish before diagnosing; recovery usually needs another broad core update, so months not weeks; "quality" includes UX and ads (Shepard's 2023 50-site study linked fixed footer and video ads with losers; no winners used push notifications); rebuilding the business model beats rewriting articles.
 
@@ -85,6 +86,7 @@ Recovery lessons (Gabe, Ray, Shepard): wait for rollout to finish before diagnos
 ## 7. AI search and zero-click
 
 - Ahrefs (Ryan Law, Xibeijia Guan, 300,000 keywords): AI Overviews cut position-1 CTR by 34.5% (March 2025 data) and 58% (December 2025 data). Position 2 lost about half its clicks; position 10 nearly 20%. **Moderate.**
+- Field experiments reported in Indig's Q4 2026 meta analysis (16 November 2026) point the same way: Agarwal and Sen found outbound organic clicks fell 39.8% when an AI Overview appeared; Wang et al. (1,100 participants) found AI Mode cut external click-through by 18.8 percentage points. **Weak (secondhand) until the papers are read.**
 - SparkToro: 58.5% of US searches zero-click in 2024 (360 open-web clicks per 1,000 searches); 2026 Similarweb-based follow-up found 68.01% and about 276 per 1,000. Different panels, so not a perfect comparison.
 - Bain: B2B software CTR down by as much as 30% in some categories; 85% of B2B buyers purchase from their "day one" list.
 - Kevin Indig (70-user think-aloud study, May 2025; 846K-session clickstream, 2026): AI Overviews create a comparison environment where users still click to verify; in AI Mode users accepted product recommendations 88% of the time; brand and authority are the first filter users apply; 91% of citations appear in only one of ChatGPT, Perplexity or AI Overviews.
@@ -115,7 +117,7 @@ From Solis (three layers: AI presence, readiness, business impact), Fishkin (zer
 ## 10. Expert disagreements and caveats
 
 - Most evidence is correlational. Only SearchPilot's tests are causal, and they're site-specific (5% A/A false-positive rate).
-- Datasets disagree on the same update: SISTRIX UK showed Reddit and Instagram as March 2026 winners while Amsive US showed them as losers. Visibility indices measure rankings, not traffic.
+- Datasets disagree on the same update: SISTRIX UK showed Reddit and Instagram as March 2026 winners while Amsive US showed them as losers. Reddit's direction also varies by update: the largest absolute SISTRIX UK loser in November 2026. Visibility indices measure rankings, not traffic.
 - AI Overview citation overlap with top-10 results is contested: Ahrefs 76% (July 2025) to 38% (March 2026); BrightEdge about 17%; Conductor 43%. One analyst argues an Ahrefs parser change partly explains the trend.
 - Niche vs breadth: Shepard favours tight focus for Google; Indig's ChatGPT data says depth matters more than narrowness.
 - Size of traffic loss: Shepard notes some studies find overall organic declines probably modest; Indig says organic is down but not all due to AI. Pain concentrates in informational publishers.
@@ -136,6 +138,8 @@ From Solis (three layers: AI presence, readiness, business impact), Fishkin (zer
 - SparkToro zero-click 2024: https://sparktoro.com/blog/2024-zero-click-search-study-for-every-1000-us-google-searches-only-374-clicks-go-to-the-open-web-in-the-eu-its-360/
 - Bain, zero-click B2B: https://www.bain.com/insights/losing-control-how-zero-click-search-affects-b2b-marketers-snap-chart/
 - Indig, Growth Memo: https://www.growth-memo.com/p/ai-halftime-report-h1-2026 and https://www.growth-memo.com/p/users-behave-differently-in-ai-overviews
+- Indig, AI Search Meta Analysis Q4 2026 (16 November 2026; Semrush sponsors the newsletter): https://www.growth-memo.com/p/ai-search-meta-analysis-q4-2026
+- SISTRIX (Steve Paine), November 2026 core update analysis: https://www.sistrix.com/blog/november-2026-core-update-radar-visibility-analysis/
 - Whitespark Local Search Ranking Factors: https://whitespark.ca/local-search-ranking-factors/
 - Local Falcon realtor AI index: https://www.localfalcon.com/research/the-realtor-ai-visibility-index
 - HotelRank OTA bias: https://hotelrank.ai/case-studies/ota-bias-gpt5-models
