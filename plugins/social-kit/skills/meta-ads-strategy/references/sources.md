@@ -1,6 +1,6 @@
 # Sources
 
-**Knowledge base last refreshed: 2026-11-08**
+**Knowledge base last refreshed: 2026-12-01**
 
 Only independent, third-party sources are used. All material published by Meta (Meta for Business, Blueprint, newsroom, help center, Meta case studies, Meta-sponsored content) is excluded. Where a third party quotes Meta, only the third party's own testing or data is used.
 
@@ -8,7 +8,7 @@ Only independent, third-party sources are used. All material published by Meta (
 
 | Source | Credibility basis | Main links |
 |---|---|---|
-| Jon Loomer (Jon Loomer Digital) | 15 years publishing on Meta ads; runs and publishes controlled tests; not affiliated with Meta | jonloomer.com/meta-ads-master-brief/ · /how-many-meta-ads-campaigns/ · /targeting-1/ · /meta-advertising-budget/ · /facebook-ads-on-a-budget/ · /19-rules-of-successful-meta-advertising/ |
+| Jon Loomer (Jon Loomer Digital) | 15 years publishing on Meta ads; runs and publishes controlled tests; not affiliated with Meta | jonloomer.com/meta-ads-master-brief/ · /how-many-meta-ads-campaigns/ · /targeting-1/ · /meta-advertising-budget/ · /facebook-ads-on-a-budget/ · /19-rules-of-successful-meta-advertising/ · pubcast.jonloomer.com/our-thinking-about-attribution-is-all-wrong/ (Nov 2026) |
 | Andrew Foxwell (Foxwell Digital) | Agency co-founder; community of 550+ media buyers; pooled practitioner input | foxwelldigital.com/blog/how-to-test-creatives-on-meta-in-2026-the-ultimate-guide-for-brands-and-media-buyers |
 | Barry Hott (Hott Growth) | Says he has run nearly $1B in Meta ads since 2008; "make ugly ads", CBO plus cost caps | buildingadswithbarry.com · motionapp.com/library/expert/barry-hott/ |
 | Charley Tichenor IV (Disrupter School) | Says he has managed $1B+ in Meta spend; created 3:2:2 | x.com/CTtheDisrupter |
