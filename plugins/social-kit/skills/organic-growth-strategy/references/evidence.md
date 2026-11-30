@@ -1,6 +1,6 @@
 # Evidence Base: Organic Growth on Meta Platforms
 
-Independent third-party data only, compiled November 2026. Meta-published material is excluded. Use these figures to justify recommendations and to benchmark a brand's current performance.
+Independent third-party data only, compiled November 2026, refreshed December 2026. Meta-published material is excluded. Use these figures to justify recommendations and to benchmark a brand's current performance.
 
 ## Contents
 
@@ -58,7 +58,7 @@ Takeaway: Reels win reach below 50K followers; carousels match or beat them abov
 
 ## 4. Instagram Reels specifics
 
-- Length (Socialinsider reach rate): under 30s 5.20%, 30-60s 5.60%, 60-90s 5.30%, 90-120s 4.30%, over 2 min 3.50%. Virev: below 3 minutes length moves views by 4% or less; over 3 minutes gets 0.76x views. Rule: 30-60s for reach, under 90s generally, never over 3 minutes without a reason.
+- Length (Socialinsider reach rate): under 30s 5.20%, 30-60s 5.60%, 60-90s 5.30%, 90-120s 4.30%, over 2 min 3.50%. Virev: below 3 minutes length moves views by 4% or less; over 3 minutes gets 0.76x views. Buffer (2.7M Reels, Jan to Aug 2026, within-account, published November 2026): 90-179s Reels reached 7.4% more people than the account's own baseline (about 4% for the typical account), 30-59s +2.7%, under 30s slightly below baseline; Reels of 3 minutes or longer reached 49.3% fewer people. Buffer calls the effect modest. Disagreement: Socialinsider (cross-account reach rate) shows reach falling after 60s, while Buffer (within-account) shows a small gain at 90-179s; both agree length under 3 minutes is a minor lever and over 3 minutes sharply cuts reach. Rule: keep Reels under 3 minutes; within that, fit length to the content (30-60s is a safe default) and do not cut a strong 2-minute Reel just to hit 60s.
 - Skip rate (leave within 3 seconds): 65.5% at 1-5K accounts, 60.5% at 100K-1M (Socialinsider). The first frame decides performance.
 - Average Reel watch time is 8.5 seconds, more than double the prior year (Metricool).
 - Captions, on-screen text and spoken audio feed Instagram search (Metricool 2026 Reels guide). Say the topic aloud and show it on screen.
@@ -178,7 +178,7 @@ No large independent studies found for Lives, broadcast channels, Facebook Group
 ## 18. Sources
 
 - Socialinsider: social-media-reach, instagram-reels-statistics, instagram-stories-benchmarks, social-media-video-statistics, how-long-can-a-video-be-on-facebook, how-to-increase-engagement-on-facebook, facebook-growth-strategy, social-media-posting-frequency (socialinsider.io)
-- Buffer: state-of-social-media-engagement-2026, how-often-to-post-on-instagram, social-media-frequency-guide, facebook-benchmarks, data-best-content-format-social-media, replying-to-comments-boosts-engagement, creator-growth-playbook (buffer.com/resources)
+- Buffer: state-of-social-media-engagement-2026, how-often-to-post-on-instagram, social-media-frequency-guide, facebook-benchmarks, data-best-content-format-social-media, replying-to-comments-boosts-engagement, creator-growth-playbook, instagram-reels-length (November 2026) (buffer.com/resources)
 - Metricool: Social Media Study 2026, Instagram Study 2026 press release, Instagram Reels guide (metricool.com)
 - Dash Social: Instagram benchmarks, Instagram Stories benchmarks (dashsocial.com)
 - Emplifi collab study via firebellymedia.co.uk
