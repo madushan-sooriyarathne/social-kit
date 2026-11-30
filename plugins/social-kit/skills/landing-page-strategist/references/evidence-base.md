@@ -1,4 +1,4 @@
-# Evidence Base for Landing Page Strategy (independent sources only, current to November 2026)
+# Evidence Base for Landing Page Strategy (independent sources only, current to December 2026)
 
 Every recommendation should trace back to something here or to a newer independent finding from the freshness check. Strength labels: **Strong** = controlled experiments, large-scale usability research or peer-reviewed studies with consistent replication; **Moderate** = large correlational data, consistent findings across several independent experts, or single well-run studies; **Weak** = small or dated samples, single case studies, vendor or agency tests without published methods.
 
@@ -83,6 +83,7 @@ Interpretation: speed is a hygiene factor with a real but site-specific effect. 
 - Server-side tagging reduces client load and gives data control; using it mainly to evade ad blockers erodes user agency (Ahava). Adds cost and maintenance. **Moderate.**
 - GA4 Enhanced Measurement form interactions often conflict with custom form tracking and miscount conversions (Analytics Mania). **Moderate.**
 - Dirty data sources: GTM plus hard-coded gtag, missing cross-domain linker, unfiltered internal traffic, duplicate submits on reload (Analytics Mania, Simo Ahava). **Strong (practitioner consensus).**
+- GTM's optimized Google destinations remove the separate Google tag library loads but carry over existing triggers and Consent Mode; the migration is opt-in, the speed gain is unmeasured, and events, consent and cross-domain must be retested before publishing (Fedorovicius, Analytics Mania, November 2026). **Moderate.**
 
 ## 6. Myths and wasted effort
 
@@ -140,6 +141,7 @@ Interpretation: speed is a hygiene factor with a real but site-specific effect. 
 - Andy Davies, anti-flicker snippets: https://andydavies.me/blog/2020/11/16/the-case-against-anti-flicker-snippets/
 - Analytics Mania, form tracking: https://www.analyticsmania.com/post/google-tag-manager-form-tracking/
 - Analytics Mania, form abandonment: https://www.analyticsmania.com/post/form-abandonment-tracking-google-tag-manager/
+- Analytics Mania, optimized tagging experience in GTM (19 November 2026): https://www.analyticsmania.com/post/optimized-tagging-experience-in-gtm/
 - Simo Ahava, Consent Mode v2: https://www.simoahava.com/analytics/consent-mode-v2-google-tags/
 - Simo Ahava, Basic Consent Mode: https://www.simoahava.com/analytics/basic-consent-mode-the-guide/
 - Simo Ahava, server-side tagging: https://www.simoahava.com/analytics/agency-transparency-control-unsolved-problems-server-side-tagging/

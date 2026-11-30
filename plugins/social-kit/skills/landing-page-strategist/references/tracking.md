@@ -99,6 +99,10 @@ Test in GTM Preview, GA4 DebugView and the network tab, plus ad platform test to
 
 Pass conditions: exactly one `generate_lead` per real lead, none on errors or spam, correct parameters, consent respected, cross-domain session preserved, lead and click IDs written to the CRM.
 
+After any container migration or major GTM update, rerun the full matrix: a successful migration does not prove events send the right data. Check for duplicate `generate_lead` hits, all three consent states and the cross-domain session before publishing (Fedorovicius, Analytics Mania, November 2026).
+
 ## 10. Tracking and speed
 
 Every tag costs main-thread time. Audit GTM quarterly: remove dead pixels, fire non-essential tags after load or on interaction, and consider server-side forwarding for ad pixels where volume justifies it.
+
+If the container is migrated to GTM's optimized Google destinations, the separate Google tag library loads are removed for those destinations, but treat any speed gain as unproven until field LCP and INP show it (Fedorovicius, Analytics Mania, November 2026). The migration is opt-in; shared settings, including automatic event detection, then apply to every optimized Google destination in the container, so confirm form interactions stay off when custom form events are in use.
