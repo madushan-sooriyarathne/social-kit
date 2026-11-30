@@ -35,7 +35,7 @@ Ask only for what you cannot find and that would change the strategy, in one sho
 
 ### 2. Freshness check
 
-The evidence base is current to November 2026. Run one or two searches for core updates or major AI search changes since then, using independent sources (Amsive, GSQi, Zyppy Signal, Growth Memo, SISTRIX, Search Engine Roundtable reporting). If something material changed, note it and adjust. Don't let this step balloon.
+The evidence base is current to December 2026. Run one or two searches for core updates or major AI search changes since then, using independent sources (Amsive, GSQi, Zyppy Signal, Growth Memo, SISTRIX, Search Engine Roundtable reporting). If something material changed, note it and adjust. Don't let this step balloon.
 
 ### 3. Discovery
 

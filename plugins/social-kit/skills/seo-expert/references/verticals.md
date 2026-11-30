@@ -53,9 +53,11 @@ Read the section for the brand's vertical. If none fits, use "Other verticals" a
 - Bain: B2B software CTR down by as much as 30%; 85% of buyers purchase from their day-one list. Being on the AI shortlist matters more than top-of-funnel blog traffic.
 - Shepard's task completion and proprietary asset findings favour free tools, templates, integration directories, documentation and original benchmark data over generic glossary content.
 - Ahrefs: recently updated "best X" lists dominate ChatGPT sources for software queries. Earn placement on third-party comparison lists rather than relying on your own.
+- Growth Memo/Siteline (Indig, November 2026; 1,500 AI agent runs across 100 B2B products): when a product hid its price, agents pulled pricing from third-party sources in 45% of runs, vs 18% when a public price was listed. Simulation data; Siteline sells agent-readiness tooling. **Weak.**
 
 **Playbook**
 - Product-led pages: free tools, calculators, templates, integration pages (one per integration), docs that are public and server-rendered.
+- Publish pricing, integrations and security details as server-rendered text on your own site, or AI agents will fill the gap from third parties.
 - Original data from product usage published as benchmark reports, pitched as digital PR.
 - Comparison and alternatives pages that are honest and specific, plus outreach to third-party comparison lists and review platforms (G2, Capterra and category-specific sites).
 - Measure pipeline and signups from organic and AI referrals, branded demand, and AI share of voice for category prompts.

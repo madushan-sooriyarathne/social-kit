@@ -61,7 +61,7 @@ Ask only for what you cannot find and that changes the plan, in one short batch.
 
 ### 2. Freshness check
 
-The evidence base is current to November 2026. Run one or two searches for new independent findings on form usability, experimentation pitfalls, or GA4 and Consent Mode changes (Baymard, NN/g, Analytics Mania, Simo Ahava, Kohavi's posts). Note anything material.
+The evidence base is current to December 2026. Run one or two searches for new independent findings on form usability, experimentation pitfalls, or GA4 and Consent Mode changes (Baymard, NN/g, Analytics Mania, Simo Ahava, Kohavi's posts). Note anything material.
 
 ### 3. Discovery
 

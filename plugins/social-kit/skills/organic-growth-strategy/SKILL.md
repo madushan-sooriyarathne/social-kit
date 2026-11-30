@@ -61,7 +61,7 @@ Follow `references/output-template.md`. Keep the writing concise and direct, and
 
 ## Keeping the evidence current
 
-The evidence file reflects independent data available as of November 2026. If today's date is more than about six months later, run a quick search for the newest Socialinsider, Buffer and Metricool benchmark releases before building the plan, apply the same source policy, and note in the deliverable which figures were refreshed. Platform rules also change (the April 2026 originality change to recommendations is one example), so check for major policy changes reported by independent outlets.
+The evidence file reflects independent data available as of December 2026. If today's date is more than about six months later, run a quick search for the newest Socialinsider, Buffer and Metricool benchmark releases before building the plan, apply the same source policy, and note in the deliverable which figures were refreshed. Platform rules also change (the April 2026 originality change to recommendations is one example), so check for major policy changes reported by independent outlets.
 
 ## Honesty about the evidence
 

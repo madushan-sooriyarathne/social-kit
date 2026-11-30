@@ -1,4 +1,4 @@
-# Evidence Base for Art Direction (independent sources only, current to November 2026)
+# Evidence Base for Art Direction (independent sources only, current to December 2026)
 
 Strength labels: **Controlled** = experiment, eye-tracking or peer-reviewed econometric study; **Dataset** = independent analysis of a large effectiveness or attention database; **Consensus** = craft convention shared across several named practitioners and educators; **Single** = one named practitioner's view.
 
@@ -62,6 +62,7 @@ Platform-authored creative guidance (Meta, TikTok, YouTube/Google, LinkedIn, Pin
 - **Karen Nelson-Field, Amplified Intelligence:** 85% of digital ads get under 2.5 seconds of active attention (130,000 ad views). In scrollable media attention drops sharply after about two seconds; by a late first brand impression, about half the paid reach has scrolled away. Long ads in scroll feeds are largely wasted. **Dataset (vendor).**
 - **Teixeira, Wedel and Pieters (Marketing Science, 2010; eye tracking, about 2,000 participants, 31 commercials):** brand presence alone increases zapping; pulsing the brand briefly and repeatedly at the same total exposure cut zapping 8 to 10%. **Controlled.**
 - **Teixeira, Wedel and Pieters (JMR, 2012, facial coding plus eye tracking on online video ads):** surprise and joy concentrate attention and retain viewers. Practical form: a quick surprise at the start, then a longer stretch of joy. **Controlled.**
+- **System1 and Ebiquity, The Four New Habits of Highly Effective Advertising (November 2026; 320 UK campaigns, 20 brands, 7 sectors, about GBP 653m media):** Ebiquity econometric ROI was matched to System1 launch-day creative testing. Creative explained 70% of the modelled variation between a brand's campaigns: emotional response 49% and speed of brand recognition (Fast Fluency) 21%. The habits include getting the brand recognised in the opening seconds rather than only in the end frame, and surprise that pays off only when it turns into a positive feeling. Trade press (PPC Land, 30 November 2026) reports that campaigns in the top 10% for early recognition scored 14% above the bottom 10%, end-frame recognition showed no significant gain, and surprise alone showed no relationship with effectiveness. Observational, UK only, channels not disclosed, not validated on unseen campaigns, and both firms sell the measurement. **Dataset (vendor); per-habit figures weak (secondhand) until the full report is read.**
 - **System1 and IPA, Achtung! (2020):** ads that held attention over the first six seconds were more likely to show right-brained features up front. Co-produced with Facebook and based on small samples (10 vs 10 ads). **Dataset, directional.**
 - **VCCP Media and Nelson-Field (2025):** brands with strong distinctive assets can register in about 1.5 seconds. Agency-sponsored; applies mainly to brands with established assets. **Single/Dataset, weak.**
 
@@ -101,7 +102,7 @@ Platform-authored creative guidance (Meta, TikTok, YouTube/Google, LinkedIn, Pin
 |---|---|---|---|
 | Direct vs averted gaze | Eye-tracking: gaze at product lifts product and brand attention | Wang et al.: smiling direct gaze raises arousal; portrait convention favours eye contact; System1 links the stare to weaker TV ads | Match gaze to the shot's job; capture both |
 | Faces vs no faces | Bakhshi: strong face effect on Instagram | Li and Xie: none on Instagram; Hartmann: faces lower purchase intent | Faces for awareness and social; hands-in-use for conversion |
-| Early branding | Nelson-Field: brand early because attention decays | Teixeira: brand presence triggers zapping | Brand early but briefly, then pulse |
+| Early branding | Nelson-Field: brand early because attention decays; System1 and Ebiquity (2026) link early brand recognition, not end-frame recognition, to higher ROI | Teixeira: brand presence triggers zapping | Brand early but briefly, then pulse |
 | Left/right brain | Wood's feature lists predict effectiveness in a large dataset | Neuroscience framing contested; vendor sells the test | Use the feature lists, not the brain metaphor |
 | Polish vs authenticity | Airbnb and Li and Xie reward professional quality | NN/g and Hartmann reward real, relatable imagery | Professionally crafted, authentic-looking content, not stock gloss |
 | Rule of thirds | Taught across practitioner education | Weak academic support | Starting heuristic and copy-space tool only |
@@ -110,12 +111,15 @@ Platform-authored creative guidance (Meta, TikTok, YouTube/Google, LinkedIn, Pin
 
 - Most engagement studies use Twitter/X and Instagram data from 2010 to 2020. Treat effect sizes as directional.
 - System1, Amplified Intelligence and VCCP findings come from commercial firms; Achtung! was co-produced with Facebook.
+- System1 and Ebiquity (2026) is an observational UK model built by two measurement vendors and was not tested on unseen campaigns.
 - Gaze studies mostly use print and banner ads; angle studies are from 1992 and 2005.
 - Craft guidance (light, lens, continuity, direction) is expert consensus with an indirect link to engagement.
 - No peer-reviewed study directly tests a 1 to 3 second hook on TikTok, Reels or Shorts; hook guidance extrapolates from attention-decay data and first-seconds coding.
 
 ## 14. Sources
 
+- System1 and Ebiquity, The Four New Habits of Highly Effective Advertising: https://system1group.com/the-four-habits-of-highly-effective-advertising
+- PPC Land report on Four New Habits (30 November 2026): https://ppc.land/best-ads-beat-the-weakest-by-29-on-the-same-spend-system1-and-ebiquity-find
 - Zhang et al., Airbnb image demand: https://ideas.repec.org/a/inm/ormnsc/v68y2022i8p5644-5666.html
 - Li and Xie, images and social engagement: https://doi.org/10.2139/ssrn.3354415
 - NN/g, photos as web content: https://www.nngroup.com/articles/photos-as-web-content/

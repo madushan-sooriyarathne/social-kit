@@ -79,7 +79,7 @@ Core rules distilled from independent practitioners and third-party data. Source
   - CTC: acquisition median iROAS 1.14 across 45 stores (7-day click slightly conservative); non-acquisition median iROAS only 0.60 across 20 stores.
   - Haus: prospecting is incremental, 19% average lift to the primary KPI across 640 tests.
   - Loomer: Meta does not "make up numbers"; inflated results usually come from event setup, deduplication or repeat conversions. View-through is the flimsiest evidence. Use Breakdown by Attribution Settings and Compare Attribution Settings.
-- **Incremental Attribution setting (disputed):** Haus's July 2026 re-analysis found it now beats standard attribution (pooled 1.26x iROAS vs 0.80x the prior year). Loomer remains skeptical after worse costs in his tests. Test it in the account.
+- **Incremental Attribution setting (converging):** Haus's July 2026 re-analysis found it now beats standard attribution (pooled 1.26x iROAS vs 0.80x the prior year). Loomer, previously skeptical, now recommends it "in almost all cases" (November 2026): the wider click, view and engage-through windows mostly add remarketing-driven conversions that pad reported results rather than help Meta learn. Expect reported conversions to drop against Standard; that drop is mostly perception, not lost sales. Exception: when volume is already too thin to exit learning (expensive products), the lower reported count can starve optimization, so test it against Standard first [Loomer].
 - **Incrementality testing:** Haus experiments averaged about 18.6 days; 96% of account-wide tests detected significant lift by the midpoint. Geo holdouts are the practical method without user-level data.
 
 ## 5. Budgeting, bidding and scaling
@@ -119,5 +119,5 @@ Core rules distilled from independent practitioners and third-party data. Source
 | Exclude past customers from acquisition | Yes, retention is far less incremental (CTC) | Only when there is a proven problem (Loomer) | Exclude when a clean customer list exists and retention is run separately; otherwise define Existing Customers and monitor |
 | Bid controls | Inflated budget + cost controls (CTC, Hott) | Can starve delivery (Loomer) | Lowest cost first, caps once economics are known |
 | Creative volume | Volume finds winners (Motion) | Volume trap, diversity matters (Foxwell, Loomer) | Scale with spend, count distinct concepts |
-| Incremental Attribution | Now beats standard (Haus 2026) | Worse costs, no clear gain (Loomer) | Test it, do not default |
+| Incremental Attribution | Now beats standard (Haus 2026); Loomer's default since November 2026 | Previously skeptical (Loomer, changed position November 2026) | Default to it when conversion volume is healthy; on very low-volume accounts test it against Standard first |
 | Breadth on tiny budgets | Go broad (Loomer) | Concentrate geography (Brandlocker) | Broad within the real buying market; narrow only if budget is very small |

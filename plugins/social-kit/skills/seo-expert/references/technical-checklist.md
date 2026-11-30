@@ -42,7 +42,7 @@ Don't expect lifts from Article schema, `dateModified` alone, ratings on local p
 
 - Titles: brand, primary topic, and location where relevant. Title changes are among the few things with causal test evidence (SearchPilot), so test them where page volume allows.
 - Answer-first sections, comparison tables and self-contained passages make content easier for AI retrieval (Solis), but they help only alongside brand trust (Indig).
-- Keep key facts (prices, capacity, hours, policies) as text, not inside images.
+- Keep key facts (prices, capacity, hours, policies) as text, not inside images (Indig/Siteline: hidden pricing more than doubled AI agents' reliance on third-party sources).
 
 ## 6. Core Web Vitals and UX
 

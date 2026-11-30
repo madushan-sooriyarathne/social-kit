@@ -35,7 +35,7 @@ Ask only what you cannot find and that would change the plan, in one short batch
 
 ### 2. Freshness check
 
-The evidence base is current to November 2026. Run one or two searches for new independent research on image or video attention and creative effectiveness (Amplified Intelligence, System1, IPA, NN/g, JMR). Note anything material. Keep this short.
+The evidence base is current to December 2026. Run one or two searches for new independent research on image or video attention and creative effectiveness (Amplified Intelligence, System1, IPA, NN/g, JMR). Note anything material. Keep this short.
 
 ### 3. Discovery
 
