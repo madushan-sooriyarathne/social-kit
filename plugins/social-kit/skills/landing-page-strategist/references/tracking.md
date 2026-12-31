@@ -103,6 +103,6 @@ After any container migration or major GTM update, rerun the full matrix: a succ
 
 ## 10. Tracking and speed
 
-Every tag costs main-thread time. Audit GTM quarterly: remove dead pixels, fire non-essential tags after load or on interaction, and consider server-side forwarding for ad pixels where volume justifies it.
+Every tag costs main-thread time; more than 40 ms of GTM work during a click uses a fifth of a 200 ms INP budget (Matuška, PageSpeed.ONE, December 2026). Audit GTM quarterly: remove dead pixels, fire non-essential tags after load or on interaction, and consider server-side forwarding for ad pixels where volume justifies it.
 
 If the container is migrated to GTM's optimized Google destinations, the separate Google tag library loads are removed for those destinations, but treat any speed gain as unproven until field LCP and INP show it (Fedorovicius, Analytics Mania, November 2026). The migration is opt-in; shared settings, including automatic event detection, then apply to every optimized Google destination in the container, so confirm form interactions stay off when custom form events are in use.

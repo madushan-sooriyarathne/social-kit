@@ -1,4 +1,4 @@
-# Evidence Base for Landing Page Strategy (independent sources only, current to December 2026)
+# Evidence Base for Landing Page Strategy (independent sources only, current to January 2027)
 
 Every recommendation should trace back to something here or to a newer independent finding from the freshness check. Strength labels: **Strong** = controlled experiments, large-scale usability research or peer-reviewed studies with consistent replication; **Moderate** = large correlational data, consistent findings across several independent experts, or single well-run studies; **Weak** = small or dated samples, single case studies, vendor or agency tests without published methods.
 
@@ -73,6 +73,7 @@ Every recommendation should trace back to something here or to a newer independe
 | Average load time directly affected conversion in one Magento store | Stadnik and Nowak, 2017, peer-reviewed, observational | Moderate |
 | 90% of pages include at least one third party; median 16 third-party domains; 41% of mobile home pages could use third-party facades | HTTP Archive Web Almanac 2025 (community-authored) | Strong (descriptive) |
 | Anti-flicker snippets hide the whole page until the testing tool loads; 1.7 seconds of blank screen measured in one example; default timeouts are far too long | Andy Davies, 2020 | Strong (mechanism) |
+| GTM rules of thumb: a container above about 60 tags, variables or triggers, start-up above 150 ms, or more than 40 ms of GTM work during a click (a fifth of the INP budget) is worth cleaning up; one insurer cut INP from about 0.34 s to 0.24 s by optimizing GTM | Matuška, PageSpeed.ONE, Web Performance Calendar 2026, consultant | Weak (author heuristics, single client) |
 | "0.1s = 8% more conversions" | Deloitte/55, Google-commissioned | Excluded under source policy |
 
 Interpretation: speed is a hygiene factor with a real but site-specific effect. It matters most on mobile paid traffic, where a slow LCP wastes spend before the visitor sees the offer.
@@ -132,6 +133,7 @@ Interpretation: speed is a hygiene factor with a real but site-specific effect. 
 - NN/g, wizards: https://www.nngroup.com/articles/wizards/
 - Baymard, required and optional fields: https://baymard.com/research-articles/required-optional-form-fields
 - Baymard, checkout form fields: https://baymard.com/research-articles/checkout-flow-average-form-fields
+- Matuška, Is Google Tag Manager slowing down your website? (10 December 2026): https://calendar.perfplanet.com/2026/is-google-tag-manager-slowing-down-your-website/
 - Wroblewski, inline validation: https://www.lukew.com/ff/entry.asp?883=
 - Seckler et al., web form guidelines: https://www.researchgate.net/publication/263350416_Designing_Usable_Web_Forms_-_Empirical_Evaluation_of_Web_Form_Improvement_Guidelines_Web
 - Mozilla page load speed: https://blog.mozilla.org/metrics/2010/03/31/firefox-page-load-speed-part-i/
