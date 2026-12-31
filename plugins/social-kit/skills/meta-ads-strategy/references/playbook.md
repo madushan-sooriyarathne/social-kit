@@ -29,7 +29,7 @@ Core rules distilled from independent practitioners and third-party data. Source
 **Testing structure.**
 - Loomer dropped separate testing campaigns. He uses Meta's built-in creative testing tool (2 to 5 ads inside the live ad set, even spend, no auction overlap) because an ad that wins in isolation often fails once moved.
 - Hott: CBO with cost caps and minimum spend on new ad sets so new creative gets a fair shot. Judge batches by campaign spend, not single-ad CPA. He has shown a $800K/month CBO campaign with 200+ ads each spending $1,000+, which undercuts the claim that CBO starves everything but one or two ads.
-- Tichenor's 3:2:2 method: flexible ads with 3 creatives, 2 primary texts, 2 headlines, letting the platform find combinations inside a simple structure.
+- Tichenor's 3:2:2 method: flexible ads with 3 creatives, 2 primary texts, 2 headlines, letting the platform find combinations inside a simple structure. Flexible Format and Dynamic Creative are being phased out in favour of the multimedia creative workflow (up to 10 distinct images and videos per ad, each with its own crops, text and destination); Loomer uses it but calls it "confusing and buggy" (December 2026). The 3:2:2 mix still works as a starting volume, but expect the setup screens to differ [Loomer].
 - Synthesis: new or low-data accounts benefit from occasional ABO forced-spend tests for clean reads on big new ideas. Mature accounts test inside CBO or Advantage+.
 
 ## 2. Creative strategy
@@ -69,17 +69,19 @@ Core rules distilled from independent practitioners and third-party data. Source
 - Retargeting happens automatically. Audience Segment breakdowns show about 20 to 25% of a broad Sales campaign's budget going to engaged users and existing customers (range 10 to 40%). A separate remarketing campaign usually reaches them twice [Loomer].
 - Define Audience Segments properly: Engaged Audience broadly, Existing Customers precisely.
 - Use value rules instead of restrictions. Loomer's lead-gen example: bidding 90% less on 65+ and 20% less on 55 to 64 cut 65+ spend from 45% to under 2% without excluding anyone.
+- Placement controls (2026): for some, but not all, advertisers, ad-set placement, platform, device and OS controls were removed from Sales, Leads, App Promotion and Engagement campaigns; account-level placement controls remain. Handle weak placements with value rules, but placement bid reductions are capped at 50%, so a placement can no longer be bid down 90%. Loomer: Advantage+ Placements "was almost always the better approach anyway" (December 2026) [Loomer].
 
 ## 4. Tracking and measurement
 
-- **Signal quality is table stakes.** Conversions API required; target Event Match Quality 7+ out of 10 [CTC]. Pixel-only misses conversions to ad blockers, cookie limits and cross-device journeys.
+- **Signal quality is table stakes.** Conversions API required; target Event Match Quality 7+ out of 10 [CTC]. Pixel-only misses conversions to ad blockers, cookie limits and cross-device journeys. The Conversions API Gateway for web events now has no extra cost and one-click setup, so cost is no longer a reason to skip CAPI; send both web and CRM events server-side [Loomer, December 2026].
+- **Check Automatic Events.** Meta's AI can add standard events automatically; on Loomer's own site it suggested events, such as a second CompleteRegistration, that would duplicate ones he already fires, and he is leaning toward turning the feature off. Accounts with a deliberate event setup should review or disable it, because duplicates inflate results [Loomer, December 2026].
 - **Attribution changes (2026):** 7-day and 28-day view windows removed from the Ads Insights API in January 2026. From March 2026 click-through counts link clicks only; likes, shares and saves moved to "engage-through" (1-day). Default is now 7-day click, 1-day engage-through, 1-day view. Reported click conversions dropped with no real change in performance, so baseline from mid-March 2026.
 - **How much to trust Meta's numbers:**
   - Haus: 7-day click under-reports DTC results by about 15% on average ($100 attributed ≈ $115 incremental).
   - CTC: acquisition median iROAS 1.14 across 45 stores (7-day click slightly conservative); non-acquisition median iROAS only 0.60 across 20 stores.
   - Haus: prospecting is incremental, 19% average lift to the primary KPI across 640 tests.
-  - Loomer: Meta does not "make up numbers"; inflated results usually come from event setup, deduplication or repeat conversions. View-through is the flimsiest evidence. Use Breakdown by Attribution Settings and Compare Attribution Settings.
-- **Incremental Attribution setting (disputed):** Haus's July 2026 re-analysis found it now beats standard attribution (pooled 1.26x iROAS vs 0.80x the prior year). Loomer remains skeptical after worse costs in his tests. Test it in the account.
+  - Loomer: Meta does not "make up numbers"; inflated results usually come from event setup, deduplication or repeat conversions. View-through is the flimsiest evidence. Use Breakdown by Attribution Settings and Compare Attribution Settings. These breakdowns (including First conversion vs All other conversions) do not work on ad sets using Incremental Attribution, so read them on Standard ad sets or before switching [Loomer, December 2026].
+- **Incremental Attribution setting (converging):** Haus's July 2026 re-analysis found it now beats standard attribution (pooled 1.26x iROAS vs 0.80x the prior year). Loomer, previously skeptical, now recommends it "in almost all cases" (November 2026): the wider click, view and engage-through windows mostly add remarketing-driven conversions that pad reported results rather than help Meta learn. Expect reported conversions to drop against Standard; that drop is mostly perception, not lost sales. Exception: when volume is already too thin to exit learning (expensive products), the lower reported count can starve optimization, so test it against Standard first [Loomer].
 - **Incrementality testing:** Haus experiments averaged about 18.6 days; 96% of account-wide tests detected significant lift by the midpoint. Geo holdouts are the practical method without user-level data.
 
 ## 5. Budgeting, bidding and scaling
@@ -98,6 +100,7 @@ Core rules distilled from independent practitioners and third-party data. Source
 - The algorithm is literal: optimize for clicks and you get cheap, low-quality clicks [Loomer].
 - Use the Sales objective even for website lead events; it unlocks Audience Segment reporting [Loomer].
 - **Lead quality:** send CRM stages back through CAPI and use the Conversion Leads goal. Commonly cited eligibility: about 200 leads/month, daily CRM uploads, Meta lead ID stored per record, target stage reached by 1 to 40% of leads within 28 days. Below that, use Higher Intent forms, qualifying questions and value rules. Respond within minutes; speed-to-lead affects both conversion and the signal Meta learns from.
+- **Qualified website leads:** Leads campaigns using the Website conversion location can now maximize qualified leads, with "qualified" defined by a sequenced CRM event. Loomer fires a quality event when a subscriber clicks a link within 30 days of joining and finds it works better than instant forms for him; consider it when Conversion Leads thresholds are out of reach (single account, no figures) [Loomer, December 2026].
 - **Offer and landing page first.** Heath's framework starts with the offer. Hott attributes overnight ROAS swings to site changes and stockouts. Ad-to-landing-page mismatch is a costly, common mistake (Hostfully). When results are poor, check ads, offer and landing page before touching structure.
 
 ## 7. Common mistakes
@@ -119,5 +122,5 @@ Core rules distilled from independent practitioners and third-party data. Source
 | Exclude past customers from acquisition | Yes, retention is far less incremental (CTC) | Only when there is a proven problem (Loomer) | Exclude when a clean customer list exists and retention is run separately; otherwise define Existing Customers and monitor |
 | Bid controls | Inflated budget + cost controls (CTC, Hott) | Can starve delivery (Loomer) | Lowest cost first, caps once economics are known |
 | Creative volume | Volume finds winners (Motion) | Volume trap, diversity matters (Foxwell, Loomer) | Scale with spend, count distinct concepts |
-| Incremental Attribution | Now beats standard (Haus 2026) | Worse costs, no clear gain (Loomer) | Test it, do not default |
+| Incremental Attribution | Now beats standard (Haus 2026); Loomer's default since November 2026 | Previously skeptical (Loomer, changed position November 2026) | Default to it when conversion volume is healthy; on very low-volume accounts test it against Standard first |
 | Breadth on tiny budgets | Go broad (Loomer) | Concentrate geography (Brandlocker) | Broad within the real buying market; narrow only if budget is very small |

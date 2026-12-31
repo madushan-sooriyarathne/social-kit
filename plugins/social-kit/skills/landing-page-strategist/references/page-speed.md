@@ -50,7 +50,7 @@ Enforce with Lighthouse CI or bundle-size checks on every deploy.
 - **Client-side A/B testing and anti-flicker snippets.** The snippet hides the whole page until the testing script loads; Andy Davies measured 1.7 s of blank screen in one example and called common default timeouts far too high. This directly delays LCP for every visitor in the test.
 - **Video and oversized hero images.** Background video delays LCP and often does not autoplay on mobile. Use a poster image as the LCP element.
 - **Web fonts.** Many weights, render blocking, and layout shift on fallback swap.
-- **GTM bloat.** Every Custom HTML tag runs on the main thread. Dead pixels accumulate.
+- **GTM bloat.** Every Custom HTML tag runs on the main thread. Dead pixels accumulate. Quick check: more than about 60 tags, variables or triggers, a container slower than 150 ms to start, or more than 40 ms of GTM work during a click all justify a cleanup; in Custom HTML read each GTM variable once and pass static values through the dataLayer (Matuška, PageSpeed.ONE, December 2026, author heuristics).
 - **Consent banners** injected late cause CLS; reserve their space or overlay without shifting content.
 - **Client-rendered content.** Pages that fetch content in the browser render late and are invisible to crawlers that do not run JavaScript.
 

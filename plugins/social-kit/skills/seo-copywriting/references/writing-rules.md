@@ -26,6 +26,7 @@ Exact match or a natural close variant both count. "Luxury villa in Hikkaduwa" c
 ## Answer formatting for snippets and AI answers
 
 - Under each question H2, give a direct answer of about 40 to 50 words first, then expand.
+- Make that answer literal: the number, name, price, date or yes/no the question asks for, not background on the topic. In Ahrefs' December 2026 ChatGPT study, having a direct answer on the page separated cited from skipped pages (54% vs 22%); its position did not.
 - Use numbered lists for processes, bulleted lists for options, and a table for comparisons or rates when the SERP shows those formats.
 - Answer the fan-out sub-questions around the topic (cost, duration, best time, who it suits, alternatives), not only the head term. Ahrefs found ranking for these correlated 0.77 with AI Overview citation.
 - Keep entity facts consistent with the brand's other profiles (name, location, category, contact), since AI systems cross-check sources.

@@ -17,7 +17,7 @@ Other frameworks: client-rendered SPAs (plain React, Vue, Angular builds) usuall
 - robots.txt: not blocking important sections; a deliberate policy for AI search crawlers (OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Claude-User) and training crawlers (GPTBot, ClaudeBot, Google-Extended, CCBot). Blocking search crawlers removes the brand from those AI answers; blocking training crawlers is a business choice. Solis's "Accessible" criterion covers this audit.
 - XML sitemap present, referenced in robots.txt, listing only canonical, indexable URLs. For headless CMS builds, generate it from the CMS.
 - Canonical tags on every page pointing at the preferred URL; no conflicting canonicals across language or parameter variants.
-- No orphan pages; no large sets of thin or near-duplicate pages (tag archives, empty filters, auto-generated location pages).
+- No orphan pages; no large sets of thin or near-duplicate pages (tag archives, empty filters, auto-generated location pages). Watch the indexed page count: large programmatic sets with AI-written filler can be deindexed algorithmically almost entirely (Gabe, December 2026).
 - Correct status codes: real 404s, 301s for moved pages, no soft 404s.
 - hreflang if the site targets multiple languages or countries.
 
@@ -42,7 +42,7 @@ Don't expect lifts from Article schema, `dateModified` alone, ratings on local p
 
 - Titles: brand, primary topic, and location where relevant. Title changes are among the few things with causal test evidence (SearchPilot), so test them where page volume allows.
 - Answer-first sections, comparison tables and self-contained passages make content easier for AI retrieval (Solis), but they help only alongside brand trust (Indig).
-- Keep key facts (prices, capacity, hours, policies) as text, not inside images.
+- Keep key facts (prices, capacity, hours, policies) as text, not inside images (Indig/Siteline: hidden pricing more than doubled AI agents' reliance on third-party sources).
 
 ## 6. Core Web Vitals and UX
 

@@ -28,6 +28,7 @@ Plan one shoot that feeds several edits:
 ## 2. The hook (first 1 to 2 seconds)
 
 - Open on a person doing something or a striking reveal of place. Surprise concentrates attention (Teixeira et al., 2012); right-brained features up front held attention better in System1 and IPA coding (directional).
+- Surprise alone is not enough: it pays off when it resolves into a positive feeling (System1 and Ebiquity, 2026, vendor dataset). Plan what the viewer feels in the second after the hook, not just the hook itself.
 - Never open on a logo card or slow fade.
 - Write two or three hook options per cut-down so they can be tested.
 
@@ -40,6 +41,7 @@ Hook patterns that fit most brands:
 ## 3. Brand presence
 
 - Get the brand or product visible within the first 2 seconds in feed edits.
+- Recognition in the opening seconds is what counts; an end-frame logo does not make up for a late brand (System1 and Ebiquity, 2026, vendor dataset).
 - Pulse it: brief, repeated appearances (product in hand, logo on a cup, signage) rather than one long logo block. Same total exposure, 8 to 10% less zapping (Teixeira et al., 2010).
 - Distinctive assets (colour, shape, sound mnemonic) register faster for established brands.
 

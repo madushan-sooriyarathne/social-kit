@@ -67,7 +67,7 @@ What was given, what was inferred from the site, what was assumed. Mark assumpti
 Tracking (pixel, CAPI, deduplication, Event Match Quality target 7+), conversion event with value, landing page and offer match, response time for leads or enquiries. Mark each as ready, missing or unknown, and list blockers first.
 
 ## Optimization event and measurement
-The event to optimize for and why. Attribution setting and how to read results (break down click vs view). The incrementality check planned for this account.
+The event to optimize for and why. Attribution setting and how to read results (break down click vs view on Standard ad sets; the breakdowns are not available under Incremental Attribution). The incrementality check planned for this account.
 
 ## Account structure
 Campaigns and ad sets as a small table: name, objective, optimization event, targeting, budget, purpose. Include the budget_math output (conversions per week, ad sets supportable) in one or two lines.
