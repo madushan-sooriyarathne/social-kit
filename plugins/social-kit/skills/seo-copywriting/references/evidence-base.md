@@ -1,4 +1,4 @@
-# Evidence Base for SEO Copywriting (independent sources only, current to November 2026)
+# Evidence Base for SEO Copywriting (independent sources only, current to January 2027)
 
 Strength labels: **Strong** = controlled single-variable tests; **Moderate** = large correlational datasets or consistent findings across independent analysts; **Weak** = small samples, self-reported case studies, dated or vendor marketing data.
 
@@ -66,6 +66,7 @@ Strength labels: **Strong** = controlled single-variable tests; **Moderate** = l
 - Ahrefs AI Overviews: appear on 21% of keywords, 57.9% of question queries, 46.4% of 7+ word queries; 99.9% of AI Overview keywords informational. Ranking for an AI Overview's fan-out sub-queries correlated 0.77 with being cited. **Moderate, vendor.**
 - Ahrefs CTR: AI Overviews cut position-1 CTR 34.5% (April 2025 study) and 58% (December 2025 rerun). Informational keywords now trade clicks for visibility; weigh them lower for conversion goals. **Moderate.**
 - Ahrefs Louise Linehan: burying the lead delays an LLM's understanding of the page; answer early. **Weak to moderate.**
+- Ahrefs (Linehan, December 2026; about 760 ChatGPT answers, about 3,000 retrieved pages): 54% of cited pages contained a passage that directly answered the question vs 22% of pages ChatGPT retrieved but skipped; pages that covered the topic without the exact answer were more common among skipped pages. Sections opening with the answer (75% on both) and where the matched text sat on the page did not separate cited from skipped. Only retrieved pages were studied, so it says nothing about getting found. **Weak to moderate, vendor.**
 - Kevin Indig (70-user AI Overview study): brand recognition and trust act as the first filter; users skim AI answers and verify elsewhere, especially on YMYL. **Moderate (qualitative).**
 
 ## 8. Topical authority and clustering
@@ -88,6 +89,7 @@ Strength labels: **Strong** = controlled single-variable tests; **Moderate** = l
 | Word count | Longer earns links up to about 1,000 words | No rank correlation; traffic falls past 2,000 | Match the SERP range for the intent |
 | "SEO is math" vs semantic authority | Roof's lorem ipsum ranking | GÜBÜR, Surfer: coverage and topical maps | Placement isolates; in competitive niches coverage and authority decide |
 | Ranking vs AI citation | Ahrefs July 2025: 76% of cited pages in top 10 | Ahrefs March 2026, new parser: 38% | Ranking helps, not a guarantee; cover fan-out sub-questions |
+| Answer position for AI citation | Linehan (Ahrefs): answer early so the LLM understands the page | Ahrefs December 2026: answer-first sections and answer position did not separate cited from skipped pages; having the literal answer did | Put the literal answer on the page first; lead with it as a readability habit, not a citation lever |
 
 ## 11. Caveats
 
@@ -98,6 +100,7 @@ Strength labels: **Strong** = controlled single-variable tests; **Moderate** = l
 
 ## 12. Sources
 
+- Ahrefs, How to Get Cited by ChatGPT (Linehan, 8 December 2026): https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/
 - Backlinko ranking study: https://backlinko.com/search-engine-ranking
 - Backlinko on-page SEO: https://backlinko.com/on-page-seo
 - Backlinko SEO copywriting: https://backlinko.com/seo-copywriting
