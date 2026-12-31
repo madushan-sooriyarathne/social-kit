@@ -1,4 +1,4 @@
-# Evidence Base for Art Direction (independent sources only, current to December 2026)
+# Evidence Base for Art Direction (independent sources only, current to January 2027)
 
 Strength labels: **Controlled** = experiment, eye-tracking or peer-reviewed econometric study; **Dataset** = independent analysis of a large effectiveness or attention database; **Consensus** = craft convention shared across several named practitioners and educators; **Single** = one named practitioner's view.
 
@@ -24,6 +24,7 @@ Platform-authored creative guidance (Meta, TikTok, YouTube/Google, LinkedIn, Pin
 
 - **Zhang, Lee, Singh and Srinivasan (Management Science, 2022):** panel of 7,423 Airbnb properties over 16 months. Verified professional photos raised occupancy 8.98%. Once 12 interpretable image attributes from photography and marketing literature were controlled for, the professional-photo effect became insignificant: the photographers added value by improving quality and aligning images with buyer taste. Implication: the art director's job is to codify that taste. **Controlled.**
 - **Li and Xie (Journal of Marketing Research, 2020):** adding an image to a tweet raised retweets 119% (air travel) and 213% (SUVs), likes 87% and 151%. Professional photos were most preferred; screenshots attracted least engagement. Raters described high-quality images as having a clear theme subject, following composition rules, with proper lighting and high resolution. **Controlled.**
+- **Kotsafti-Apergi, Rizouli, Nega and Kourtesis (arXiv preprint, 6 December 2026):** 155 adults rated 12 vaccination ads with webcam eye tracking. Low-quality AI images were rated less credible than the original photos (d = 0.82) and than high-quality AI images (d = 0.63); high-quality AI images did not differ reliably from originals in the main model, and an AI disclosure label had no main effect (it interacted with image quality, but no simple effect survived correction). Implication: if AI imagery is used at all, hold it to the same quality bar as photography, because visible artefacts cost credibility. **Controlled** (preprint, not peer reviewed; young student sample, one health campaign).
 
 ## 2. Information-carrying vs decorative imagery
 
@@ -112,6 +113,7 @@ Platform-authored creative guidance (Meta, TikTok, YouTube/Google, LinkedIn, Pin
 - Most engagement studies use Twitter/X and Instagram data from 2010 to 2020. Treat effect sizes as directional.
 - System1, Amplified Intelligence and VCCP findings come from commercial firms; Achtung! was co-produced with Facebook.
 - System1 and Ebiquity (2026) is an observational UK model built by two measurement vendors and was not tested on unseen campaigns.
+- Evidence on AI-generated imagery is thin and recent: one preprint (Kotsafti-Apergi et al., 2026) with a student sample and health ads only; a robustness check in the same paper did find originals slightly ahead of high-quality AI images.
 - Gaze studies mostly use print and banner ads; angle studies are from 1992 and 2005.
 - Craft guidance (light, lens, continuity, direction) is expert consensus with an indirect link to engagement.
 - No peer-reviewed study directly tests a 1 to 3 second hook on TikTok, Reels or Shorts; hook guidance extrapolates from attention-decay data and first-seconds coding.
@@ -120,6 +122,7 @@ Platform-authored creative guidance (Meta, TikTok, YouTube/Google, LinkedIn, Pin
 
 - System1 and Ebiquity, The Four New Habits of Highly Effective Advertising: https://system1group.com/the-four-habits-of-highly-effective-advertising
 - PPC Land report on Four New Habits (30 November 2026): https://ppc.land/best-ads-beat-the-weakest-by-29-on-the-same-spend-system1-and-ebiquity-find
+- Kotsafti-Apergi et al., image quality vs AI disclosure labels (preprint, December 2026): https://arxiv.org/abs/2612.10063
 - Zhang et al., Airbnb image demand: https://ideas.repec.org/a/inm/ormnsc/v68y2022i8p5644-5666.html
 - Li and Xie, images and social engagement: https://doi.org/10.2139/ssrn.3354415
 - NN/g, photos as web content: https://www.nngroup.com/articles/photos-as-web-content/
